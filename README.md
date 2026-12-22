@@ -1,77 +1,90 @@
 <div align="center">
 
-<a href="https://ayzex.netlify.app"><img src="assets/hero.svg" width="100%" alt="Ayush Kumar Singh, AI/ML Engineer and Team Lead at Ethara AI. We do not fear the model that fails the test. We fear the one that swears it passed." /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=180&section=header&text=Ayush%20Kumar%20Singh&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20LLM%20Evaluation%20%C2%B7%20Agentic%20Systems&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header banner" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ff3b30?style=for-the-badge&logo=netlify&logoColor=white)](https://ayzex.netlify.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge)](https://www.linkedin.com/in/ayzex-zx/) [![Email](https://img.shields.io/badge/Email-0a0a0b?style=for-the-badge&logo=gmail&logoColor=ff3b30)](mailto:ayushorea711@gmail.com) [![X](https://img.shields.io/badge/X-0a0a0b?style=for-the-badge&logo=x&logoColor=ece7dc)](https://x.com/ayush_xn)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Ayush+Kumar+Singh+%F0%9F%91%8B;AI+Engineer+%26+Team+Lead+%40+Ethara+AI;I+build+and+break+LLM+systems;Agentic+AI+%C2%B7+LLM+Evaluation+%C2%B7+RLHF" alt="Typing SVG" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayzex-zx/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ayushorea711@gmail.com) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/ayush_xn) ![Open to work](https://img.shields.io/badge/Open%20to-AI%20Engineer%20%2F%20FDE%20roles-22C55E?style=flat) ![Profile views](https://komarev.com/ghpvc/?username=Ayze3x&label=Profile%20views&color=7C3AED&style=flat)
 
 </div>
 
-<img src="assets/h-soul.svg" width="100%" alt="01. The Soul: who wields the blade" />
+---
 
-I'm an AI/ML engineer in Gurugram, India, and I build the tests that **frontier models fail**. At [Ethara AI](https://www.linkedin.com/company/ethara-ai/) I lead a 28-member team making code-understanding and terminal benchmarks that expose where models break on reasoning, execution and self-verification.
+### 🧠 About me
 
-I started as an LLM trainer at Outlier, joined Ethara AI as a software engineer, and was promoted to team lead two months later. Away from the benchmarks I design cinematic portfolio sites, play football, solve Rubik's cubes and plan the next trip.
+I lead a **28-member team at [Ethara AI](https://www.linkedin.com/company/ethara-ai/)** building adversarial benchmarks that expose where frontier LLMs fail at reasoning, execution and self-verification.
 
-**Open to AI Engineer and Forward Deployed Engineer roles.**
+- 🤖 Built core parts of **Trinity**, a multi-agent framework where 5 specialised LLM agents author, audit and gatekeep evaluation tasks, with an information barrier, a 12-lane audit pipeline and Ed25519-signed artifacts
+- 🧪 Design **Terminal-Bench-style tasks**: sealed Docker environments, hidden verifiers, LLM-as-a-Judge rubrics, reward-hacking defences
+- 🎯 Hands-on with **RLHF, SFT, RAG and agent orchestration**, and I ship full-stack products end to end
+- 🏆 Promoted to Team Lead in 2 months · team ranked **Top 5** across 800+ people
+- ⚽ Off the keyboard: football, Rubik's cubes, building websites for fun, travel
 
-<img src="assets/stats.svg" width="100%" alt="28 engineers led. Top 5 team ranking. 25+ AI training projects. Top 100 of 800+ employees." />
+---
 
-<img src="assets/h-portfolio.svg" width="100%" alt="02. The Portfolio: a Bleach-themed 3D site, built by hand" />
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Real-time-chat-Bot**](https://github.com/Ayze3x/Real-time-chat-Bot) | Trainable GPT chatbot that learns from PDFs, docs, websites and YouTube, with Google auth and Celery workers | Python · Django REST · LangChain · Pinecone/FAISS · PostgreSQL |
+| [**Ayzex-projects**](https://github.com/Ayze3x/Ayzex-projects) | RAG app and notebook: retrieval-augmented Q&A over custom documents | Python · LangChain · FAISS |
+| [**groomfinder**](https://github.com/Ayze3x/groomfinder) | Location-based salon & grooming discovery and booking app with Firebase OTP auth | React · Node.js · Express · Firestore |
+| [**Enterprise_Dashboardd**](https://github.com/Ayze3x/Enterprise_Dashboardd) | Enterprise analytics dashboard ([live demo](https://enterprisedashboard.lovable.app/)) | TypeScript · React |
+| [**Team-Task-Management-**](https://github.com/Ayze3x/Team-Task-Management-) | Team task and workflow management app | TypeScript |
+| [**My_Webs**](https://github.com/Ayze3x/My_Webs) | Collection of websites I've designed and built | HTML · CSS · JS |
+
+---
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,react,nextjs,django,mongodb,postgres,firebase&theme=dark" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux,git,github,vscode,figma,html,css&theme=dark" alt="Infra and tools" />
+</p>
+
+**AI / ML:** ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![RLHF](https://img.shields.io/badge/RLHF%20%2F%20SFT-7C3AED?style=flat-square) ![LLM-as-a-Judge](https://img.shields.io/badge/LLM--as--a--Judge-06B6D4?style=flat-square)
+
+---
+
+### 📊 GitHub stats
 
 <div align="center">
 
-<a href="https://ayzex.netlify.app"><img src="assets/portfolio-preview.gif" width="100%" alt="Animated preview of the portfolio: the Ichigo hero, the Bankai interlude, skills orbiting Aizen, the King Quincy zone and the Ulquiorra contact page" /></a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayze3x&theme=tokyonight" width="95%" alt="Profile details" />
 
-<a href="https://ayzex.netlify.app"><img src="assets/enter.svg" width="340" alt="Enter the portfolio" /></a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ayze3x&theme=tokyonight" height="160" alt="Stats" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ayze3x&theme=tokyonight" height="160" alt="Top languages by commit" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ayze3x&theme=tokyonight" height="160" alt="Repos per language" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ayze3x&theme=tokyonight&utcOffset=5.5" height="160" alt="Productive time" />
+
+<img src="https://streak-stats.demolab.com?user=Ayze3x&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak stats" />
 
 </div>
 
-| | |
-|:---:|:---:|
-| <a href="https://ayzex.netlify.app"><img src="assets/shot-reiatsu.jpg" alt="Skills orbiting a 3D Aizen" /></a><br/>**Reiatsu** · skills in orbit | <a href="https://ayzex.netlify.app"><img src="assets/shot-zanpakuto.jpg" alt="Projects sealed behind chains with a Bankai release" /></a><br/>**Zanpakutō** · sealed projects |
-| <a href="https://ayzex.netlify.app"><img src="assets/shot-king-quincy.jpg" alt="King Quincy Zone with drifting eyes and a Hollow mask" /></a><br/>**King Quincy Zone** · web design work | <a href="https://ayzex.netlify.app"><img src="assets/shot-cero.jpg" alt="Contact page with a 3D Ulquiorra" /></a><br/>**Cero** · contact |
+---
 
-Built with React, TypeScript, three.js and Vite. Click the logo on the site to play **Hollow Hunt**, a hidden mini game.
-
-<img src="assets/h-record.svg" width="100%" alt="03. Gotei Record: divisions served, newest first" />
-
-**壱 · Team Lead, AI Training Projects** · Ethara AI · Jul 2026 to present
-- Design evaluation tasks end to end in the Harbor / Terminal-Bench 2.0 format: sealed Docker environments, reference solutions and hidden verifiers.
-- Engineer two-channel grading, with weighted tests on hidden inputs plus LLM-as-a-Judge rubrics that penalise false claims.
-- Harden tasks against reward hacking with sandboxed graders and inverted cheat checks.
-
-**弐 · Software Engineer, AI/ML and LLM Training** · Ethara AI · May to Jul 2026
-- Built core parts of **Trinity**, a multi-agent framework where five specialised LLM agents author and audit tasks behind an information barrier.
-- Contributed to a 12-lane audit pipeline gated by approval from 3+ models, with Ed25519-signed ledgers.
-- Worked on RLHF and SFT across 16+ projects.
-
-**参 · LLM Trainer** · Outlier · Jan to Jun 2025
-- Built LLM evaluation datasets, improving quality and consistency by 15%, and React tooling that cut manual annotation effort by 20%.
-
-<img src="assets/h-zanpakuto.svg" width="100%" alt="04. Zanpakuto: every project is a sealed blade" />
-
-<p align="center">
-<a href="https://github.com/Ayze3x/Real-time-chat-Bot"><img src="assets/p-chatbot.svg" width="49%" alt="RAG Chatbot: trainable GPT chatbot that learns from PDFs, docs, websites and YouTube. Django, LangChain, Pinecone, FAISS." /></a>
-<a href="https://github.com/Ayze3x/groomfinder"><img src="assets/p-groomfinder.svg" width="49%" alt="GroomFinder: find and book nearby barbershops, salons and spas. React, Node.js, Express, Firestore." /></a>
-<a href="https://github.com/Ayze3x/Ayzex-projects"><img src="assets/p-rag.svg" width="49%" alt="Ayzex Projects: RAG app and notebook for Q&A over your documents. Python, LangChain, FAISS." /></a>
-<a href="https://github.com/Ayze3x/Enterprise_Dashboardd"><img src="assets/p-dashboard.svg" width="49%" alt="Enterprise Dashboard: analytics dashboard with a live demo. TypeScript, React." /></a>
-<a href="https://github.com/Ayze3x/Team-Task-Management-"><img src="assets/p-tasks.svg" width="49%" alt="Team Task Manager: task and workflow management for teams. TypeScript." /></a>
-<a href="https://github.com/Ayze3x/My_Webs"><img src="assets/p-webs.svg" width="49%" alt="My Webs: a collection of websites I have designed and built. HTML, CSS, JavaScript." /></a>
-</p>
-
-<p align="center">Enterprise Dashboard has a <a href="https://enterprisedashboard.lovable.app/">live demo</a>.</p>
-
-<img src="assets/h-reiatsu.svg" width="100%" alt="05. Reiatsu: skills, by pressure" />
-
-<img src="assets/skills.svg" width="100%" alt="AI/ML: LLM evaluation, benchmark design, RLHF, SFT, LLM-as-a-Judge, RAG, multi-agent systems, LangChain, Hugging Face, FAISS. Languages: Python, TypeScript, JavaScript, SQL, Bash. Build and ship: React, Node.js, Express, Django, MongoDB, Firestore, BigQuery, Docker, Linux, Git, Google Cloud, AWS EC2, Figma, Framer." />
+### 🐍 Watch the snake eat my contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayze3x/Ayze3x/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Ayze3x/Ayze3x/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 
-<img src="assets/h-cero.svg" width="100%" alt="06. Cero: open a channel" />
+---
 
-Hiring, or want a site like this one? Write to **[ayushorea711@gmail.com](mailto:ayushorea711@gmail.com)** or find me on [LinkedIn](https://www.linkedin.com/in/ayzex-zx/).
+### 🎲 Fun corner
 
-<sub>3D models by Witsanu Superball on Sketchfab, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: <a href="https://sketchfab.com/3d-models/kurosaki-ichigo-30ec19608760447c8124a70a0fdc960c">Kurosaki Ichigo</a>, <a href="https://sketchfab.com/3d-models/beyond-bankai-aizen-bd05638f83474e288c4713a534981773">Beyond Bankai Aizen</a>, <a href="https://sketchfab.com/3d-models/ulquiorra-cifer-1fbddc1ae1d54b65bc02d5968dfbf339">Ulquiorra Cifer</a>. BLEACH © Tite Kubo / Shueisha. Fan tribute, not affiliated.</sub>
+| ⚡ Quick facts | 😂 Dev joke of the day |
+|---|---|
+| 🧩 I solve Rubik's cubes to debug my brain<br/>⚽ Football on weekends, shipping code on weekdays<br/>🌍 Always planning the next trip<br/>🎨 I build websites just for fun<br/>☕ Caffeine → software, still the core loop | <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random dev joke" width="380" /> |
+
+<p align="center"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" /></p>
+
+---
+
+<div align="center">
+
+💬 **Hiring for AI Engineer / Forward Deployed Engineer roles?** [Let's talk](mailto:ayushorea711@gmail.com)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:7C3AED&height=110&section=footer" width="100%" alt="Footer wave" />
